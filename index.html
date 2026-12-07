@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>지뢰찾기 게임</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <h1>💣 지뢰찾기</h1>
+      <div class="difficulty">
+        <label for="difficulty">난이도</label>
+        <select id="difficulty">
+          <option value="easy">🟢 이지</option>
+          <option value="normal" selected>🔵 노멀</option>
+          <option value="hard">🟠 하드</option>
+          <option value="extreme">🔴 익스트림</option>
+        </select>
+      </div>
+
+    <div class="info">
+      <div>💣 남은 지뢰: <span id="mine-count">10</span></div>
+      <div>⏱️ 시간: <span id="timer">0</span>초</div>
+    </div>
+
+    <button id="restart">🔄 새 게임</button>
+
+    <p id="message">안전한 칸을 열어 보세요!</p>
+
+    <div id="board" class="board"></div>
+
+    <p class="help">
+      왼쪽 클릭: 칸 열기<br>
+      오른쪽 클릭: 깃발 표시 🚩
+    </p>
+  </main>
+</body>
+</html>
